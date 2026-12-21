@@ -18,9 +18,9 @@ npm run fetch:assets
 npm run dev
 ```
 
-打开 [localhost:3100](http://localhost:3100)，先点「左看」「回正」，看看左上角的画面怎么变。手动试玩不需要密钥。
+打开 [localhost:3100](http://localhost:3100)，点「左看」再点「回正」，观察小车的视角。窄屏上先点右上角的「模拟车」展开面板。手动试玩不需要密钥。
 
-想跟它说话，在 `app/.env` 填上 `GEMINI_API_KEY` 和自己设置的 `LAN_PASSWORD`，重启服务，选「虚拟音视频」，点「开始」。试着问一句「你能转过来看看我吗？」
+想跟它说话，把 [app/.env.example](app/.env.example) 复制为 `app/.env`，填好 `GEMINI_API_KEY` 和自己设置的 `LAN_PASSWORD`。重启服务，选「虚拟音视频」，点「开始」，允许麦克风访问。试着问一句「你能转过来看看我吗？」
 
 通话会把麦克风声音和仿真画面发给 Gemini，可能产生费用。服务也会监听局域网，默认没有密码，请在可信网络里运行。
 
