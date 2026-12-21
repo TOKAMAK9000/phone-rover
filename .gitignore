@@ -1,0 +1,8 @@
+/_work/
+.env
+.env.*
+!.env.example
+*.log
+*.pem
+*.key
+/app/public/live2d/

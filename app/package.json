@@ -1,0 +1,36 @@
+{
+  "name": "phone-rover",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "dev": "tsx server/index.ts",
+    "build": "vite build && tsc --noEmit",
+    "start": "tsx server/index.ts --production",
+    "fetch:assets": "node scripts/fetch-assets.mjs",
+    "check:rover": "node scripts/bench-rover.mjs",
+    "test:unit": "node --import tsx --test server/*.test.ts",
+    "test:e2e": "node scripts/verify-e2e.mjs",
+    "test": "npm run build && npm run test:unit && npm run test:e2e"
+  },
+  "dependencies": {
+    "@fontsource-variable/geist": "^5.2.5",
+    "@google/genai": "3.11.1",
+    "dotenv": "^17.2.3",
+    "pixi-live2d-display-lipsyncpatch": "^0.5.0-ls-8",
+    "pixi.js": "^7.4.3",
+    "selfsigned": "^5.2.0",
+    "three": "^0.182.0",
+    "ws": "^8.18.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/three": "^0.182.0",
+    "@types/ws": "^8.18.1",
+    "playwright-core": "^1.57.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.0"
+  }
+}
