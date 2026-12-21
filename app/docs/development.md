@@ -4,6 +4,10 @@
 
 ## 测试与构建
 
+浏览器测试会通过系统扬声器反复播放语音。运行前请先静音或接耳机。只想安静地检查代码，可以运行 
+pm run build 和 
+pm run test:unit。
+
 - `npm test`（构建、单元、端到端），可单跑 `npm run test:unit`、`npm run test:e2e`。
 - `npm run build` 后 `npm start`。
 - `npm run check:rover -- --mock` 执行本地模拟台架检查。构建后可单跑以下端到端测试。
